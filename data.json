@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:32:18+08:00",
+ "updated": "2026-12-16T16:53:11+08:00",
  "benchmarks": {
   "iPhone 16": {
    "128GB": {
@@ -144,7 +144,7 @@
    "c": "256GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/3/dd/87/22650348380551_884.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/3/dd/87/22650348380551_967.jpg",
    "u": "https://www.ruten.com.tw/item/show?22650348380551",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
@@ -171,18 +171,6 @@
    "i": "https://gcs.rimg.com.tw/g4/3f7/78f/elbad0973/a/da/85/22648249858693_249.jpg",
    "u": "https://www.ruten.com.tw/item/show?22648249858693",
    "s": "[艾爾巴數位通訊] 高價收購手機筆電3C",
-   "src": "露天市集"
-  },
-  {
-   "t": "[崴勝3C] 二手九成新無傷 APPLE IPHONE 16E 128G 100% 116 次",
-   "p": 14500,
-   "v": "iPhone 16e",
-   "c": "128GB",
-   "b": null,
-   "g": null,
-   "i": "https://gcs.rimg.com.tw/g1/2/f3/4b/22642900554571_509.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22642900554571",
-   "s": "崴勝3C通訊",
    "src": "露天市集"
   },
   {
@@ -303,18 +291,6 @@
    "i": "https://gcs.rimg.com.tw/g4/3f7/78f/elbad0973/6/96/5c/22644071003740_747.jpg",
    "u": "https://www.ruten.com.tw/item/show?22644071003740",
    "s": "[艾爾巴數位通訊] 高價收購手機筆電3C",
-   "src": "露天市集"
-  },
-  {
-   "t": "【PChome 24h購物】【CP認證福利品】Apple iPhone 16e 256GB 白 R99N",
-   "p": 16590,
-   "v": "iPhone 16e",
-   "c": "256GB",
-   "b": null,
-   "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/6/73/34/22649313874740_278.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22649313874740",
-   "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
   },
   {
@@ -576,7 +552,7 @@
    "c": null,
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/3/af/ad/22602940448685_591.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/3/af/ad/22602940448685_272.jpg",
    "u": "https://www.ruten.com.tw/item/show?22602940448685",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
@@ -624,7 +600,7 @@
    "c": "128GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/9/2a/a8/22648273865384_154.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/9/2a/a8/22648273865384_877.jpg",
    "u": "https://www.ruten.com.tw/item/show?22648273865384",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
@@ -702,6 +678,18 @@
    "src": "露天市集"
   },
   {
+   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 (128G)-黑色",
+   "p": 20490,
+   "v": "iPhone 16",
+   "c": "128GB",
+   "b": null,
+   "g": "福利品",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/e/18/31/22650340662321_394.jpg",
+   "u": "https://www.ruten.com.tw/item/show?22650340662321",
+   "s": "宅配滿$490免運｜ PC24h購物 露",
+   "src": "露天市集"
+  },
+  {
    "t": "【艾爾巴二手】iPhone 16 Pro 128G 6.3吋 金鈦 #二手機 #漢口店GM4FY",
    "p": 20500,
    "v": "iPhone 16 Pro",
@@ -738,6 +726,18 @@
    "src": "露天市集"
   },
   {
+   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 Pro (128G)-黑色鈦金屬",
+   "p": 20590,
+   "v": "iPhone 16 Pro",
+   "c": "128GB",
+   "b": null,
+   "g": "福利品",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/9/2a/f7/22648273865463_933.jpg",
+   "u": "https://www.ruten.com.tw/item/show?22648273865463",
+   "s": "宅配滿$490免運｜ PC24h購物 露",
+   "src": "露天市集"
+  },
+  {
    "t": "【艾爾巴二手】iPhone 16 Pro 128G 6.3吋 金鈦 #二手機 #板橋店 P5QN4",
    "p": 20600,
    "v": "iPhone 16 Pro",
@@ -756,7 +756,7 @@
    "c": null,
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/1/90/b3/22548568017075_620.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/1/90/b3/22548568017075_197.jpg",
    "u": "https://www.ruten.com.tw/item/show?22548568017075",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
@@ -780,7 +780,7 @@
    "c": "256GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/9/b5/18/22651398387992_839.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/9/b5/18/22651398387992_194.jpg",
    "u": "https://www.ruten.com.tw/item/show?22651398387992",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
@@ -792,7 +792,7 @@
    "c": "128GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/2/4b/4c/22648276560716_700.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/2/4b/4c/22648276560716_868.jpg",
    "u": "https://www.ruten.com.tw/item/show?22648276560716",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
@@ -819,18 +819,6 @@
    "i": "https://gcs.rimg.com.tw/g2/e/66/18/22645098071576_653.jpg",
    "u": "https://www.ruten.com.tw/item/show?22645098071576",
    "s": "sky166662的賣場",
-   "src": "露天市集"
-  },
-  {
-   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 (128G)-黑色",
-   "p": 20990,
-   "v": "iPhone 16",
-   "c": "128GB",
-   "b": null,
-   "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/e/18/31/22650340662321_394.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22650340662321",
-   "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
   },
   {
@@ -918,18 +906,6 @@
    "src": "露天市集"
   },
   {
-   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 Pro (128G)-黑色鈦金屬",
-   "p": 21490,
-   "v": "iPhone 16 Pro",
-   "c": "128GB",
-   "b": null,
-   "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/9/2a/f7/22648273865463_933.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22648273865463",
-   "s": "宅配滿$490免運｜ PC24h購物 露",
-   "src": "露天市集"
-  },
-  {
    "t": "∞美村數位∞Apple iPhone 16 Pro 256G 黑鈦色 漂亮二手機",
    "p": 21500,
    "v": "iPhone 16 Pro",
@@ -1010,6 +986,18 @@
    "g": "福利品",
    "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/4/34/9f/22651390687391_703.jpg",
    "u": "https://www.ruten.com.tw/item/show?22651390687391",
+   "s": "宅配滿$490免運｜ PC24h購物 露",
+   "src": "露天市集"
+  },
+  {
+   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 Pro (128G)-白色鈦金屬",
+   "p": 21900,
+   "v": "iPhone 16 Pro",
+   "c": "128GB",
+   "b": null,
+   "g": "福利品",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/1/e4/70/22650341959792_643.jpg",
+   "u": "https://www.ruten.com.tw/item/show?22650341959792",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
   },
@@ -1134,30 +1122,6 @@
    "src": "露天市集"
   },
   {
-   "t": "【PChome 24h購物】【CP認證福利品】Apple iPhone 16 Pro 128GB 白色鈦金屬 R99N",
-   "p": 22400,
-   "v": "iPhone 16 Pro",
-   "c": "128GB",
-   "b": null,
-   "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/7/74/d4/22616511097044_542.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22616511097044",
-   "s": "宅配滿$490免運｜ PC24h購物 露",
-   "src": "露天市集"
-  },
-  {
-   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 Pro (128G)-白色鈦金屬",
-   "p": 22490,
-   "v": "iPhone 16 Pro",
-   "c": "128GB",
-   "b": null,
-   "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/1/e4/70/22650341959792_254.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22650341959792",
-   "s": "宅配滿$490免運｜ PC24h購物 露",
-   "src": "露天市集"
-  },
-  {
    "t": "『澄橘』Apple iPhone 16 PRO 256G 256GB (6.3吋) 金《二手》A90155",
    "p": 22500,
    "v": "iPhone 16 Pro",
@@ -1200,7 +1164,7 @@
    "c": "256GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/3/89/ff/22625914200575_178.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/3/89/ff/22625914200575_506.jpg",
    "u": "https://www.ruten.com.tw/item/show?22625914200575",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
@@ -1236,7 +1200,7 @@
    "c": "128GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/e/0e/d3/22650340659923_769.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/e/0e/d3/22650340659923_824.jpg",
    "u": "https://www.ruten.com.tw/item/show?22650340659923",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
@@ -1266,14 +1230,14 @@
    "src": "露天市集"
   },
   {
-   "t": "【PChome 24h購物】【CP認證福利品】Apple iPhone 16 Plus 256GB 白 R99N",
+   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 (256G)-粉色",
    "p": 22990,
-   "v": "iPhone 16 Plus",
+   "v": "iPhone 16",
    "c": "256GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/2/b3/76/22632301801334_503.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22632301801334",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/6/e0/0a/22648273715210_702.jpg",
+   "u": "https://www.ruten.com.tw/item/show?22648273715210",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
   },
@@ -1374,18 +1338,6 @@
    "src": "露天市集"
   },
   {
-   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 (256G)-粉色",
-   "p": 23490,
-   "v": "iPhone 16",
-   "c": "256GB",
-   "b": null,
-   "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/6/e0/0a/22648273715210_549.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22648273715210",
-   "s": "宅配滿$490免運｜ PC24h購物 露",
-   "src": "露天市集"
-  },
-  {
    "t": "『澄橘』Apple iPhone 16 Pro 256G 256GB (6.3吋) 黑《二手3C 歡迎折抵》A89351",
    "p": 23500,
    "v": "iPhone 16 Pro",
@@ -1458,26 +1410,14 @@
    "src": "露天市集"
   },
   {
-   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 Pro (256G)-沙漠色鈦金屬",
+   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 Pro 256GB 沙漠色鈦金屬 R99N",
    "p": 23990,
    "v": "iPhone 16 Pro",
    "c": "256GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/8/7f/95/22649307717525_531.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22649307717525",
-   "s": "宅配滿$490免運｜ PC24h購物 露",
-   "src": "露天市集"
-  },
-  {
-   "t": "【PChome 24h購物】【CP認證福利品】Apple iPhone 16 Plus 256GB 粉紅 R99N",
-   "p": 23990,
-   "v": "iPhone 16 Plus",
-   "c": "256GB",
-   "b": null,
-   "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/9/2a/9d/22648273865373_389.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22648273865373",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/3/15/1f/22644040365343_833.jpg",
+   "u": "https://www.ruten.com.tw/item/show?22644040365343",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
   },
@@ -1614,6 +1554,18 @@
    "src": "露天市集"
   },
   {
+   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 Pro (256G)-白色鈦金屬",
+   "p": 24500,
+   "v": "iPhone 16 Pro",
+   "c": "256GB",
+   "b": null,
+   "g": "福利品",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/2/4b/41/22648276560705_352.jpg",
+   "u": "https://www.ruten.com.tw/item/show?22648276560705",
+   "s": "宅配滿$490免運｜ PC24h購物 露",
+   "src": "露天市集"
+  },
+  {
    "t": "【福利品】Apple iPhone 16 Pro 256GB 6.3吋 (5G)",
    "p": 24500,
    "v": "iPhone 16 Pro",
@@ -1636,6 +1588,18 @@
    "u": "https://www.smart3c.com.tw/zh-hant/products/used-apple-iphone-16-512gb-61inch-5g",
    "s": "Smart3C",
    "src": "Smart3C"
+  },
+  {
+   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 Plus (256G)-黑色",
+   "p": 24900,
+   "v": "iPhone 16 Plus",
+   "c": "256GB",
+   "b": null,
+   "g": "福利品",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/8/7f/8a/22649307717514_677.jpg",
+   "u": "https://www.ruten.com.tw/item/show?22649307717514",
+   "s": "宅配滿$490免運｜ PC24h購物 露",
+   "src": "露天市集"
   },
   {
    "t": "懇得機通訊 電池91% 二手機 iPhone 16 Pro 512G 原色鈦金屬 6.3吋 IOS 26.6.2 333",
@@ -1734,18 +1698,6 @@
    "src": "露天市集"
   },
   {
-   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 Pro (256G)-白色鈦金屬",
-   "p": 25490,
-   "v": "iPhone 16 Pro",
-   "c": "256GB",
-   "b": null,
-   "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/2/4b/41/22648276560705_352.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22648276560705",
-   "s": "宅配滿$490免運｜ PC24h購物 露",
-   "src": "露天市集"
-  },
-  {
    "t": "【炘馳通訊】iPhone 16 Pro Max 256G 黑色 二手機 中古機 信用卡分期 舊機折抵貼換 門號折抵",
    "p": 25500,
    "v": "iPhone 16 Pro Max",
@@ -1788,7 +1740,7 @@
    "c": "256GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/4/24/cd/22625921580237_321.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/4/24/cd/22625921580237_614.jpg",
    "u": "https://www.ruten.com.tw/item/show?22625921580237",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
@@ -1862,18 +1814,6 @@
    "g": "全新未拆",
    "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/e/70/ab/22650355365035_658.jpg",
    "u": "https://www.ruten.com.tw/item/show?22650355365035",
-   "s": "宅配滿$490免運｜ PC24h購物 露",
-   "src": "露天市集"
-  },
-  {
-   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 Plus (256G)-黑色",
-   "p": 25990,
-   "v": "iPhone 16 Plus",
-   "c": "256GB",
-   "b": null,
-   "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/8/7f/8a/22649307717514_841.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22649307717514",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
   },
@@ -2136,7 +2076,7 @@
    "c": "256GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/3/ed/22/22632340678946_285.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/3/ed/22/22632340678946_133.jpg",
    "u": "https://www.ruten.com.tw/item/show?22632340678946",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
@@ -2163,6 +2103,18 @@
    "i": "https://a.rimg.com.tw/c1/0f1/c2c/xyxy875760/0/ac/22645107355820_879.jpg",
    "u": "https://www.ruten.com.tw/item/show?22645107355820",
    "s": "慧亞的3C手機賣場",
+   "src": "露天市集"
+  },
+  {
+   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 Pro Max (256G)-沙漠色鈦金屬",
+   "p": 27900,
+   "v": "iPhone 16 Pro Max",
+   "c": "256GB",
+   "b": null,
+   "g": "福利品",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/1/b9/69/22649306225001_357.jpg",
+   "u": "https://www.ruten.com.tw/item/show?22649306225001",
+   "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
   },
   {
@@ -2286,18 +2238,6 @@
    "src": "露天市集"
   },
   {
-   "t": "【PChome 24h購物】【CP認證福利品】Apple iPhone 16 Pro Max 256GB 沙漠色鈦金屬 ",
-   "p": 28500,
-   "v": "iPhone 16 Pro Max",
-   "c": "256GB",
-   "b": null,
-   "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/7/e8/1e/22630219670558_336.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22630219670558",
-   "s": "宅配滿$490免運｜ PC24h購物 露",
-   "src": "露天市集"
-  },
-  {
    "t": "【福利品】Apple iPhone 16 Pro 512GB 6.3吋 (5G)",
    "p": 28500,
    "v": "iPhone 16 Pro",
@@ -2310,14 +2250,14 @@
    "src": "Smart3C"
   },
   {
-   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 Pro Max (256G)-沙漠色鈦金屬",
-   "p": 28990,
+   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 Pro Max (256G)-黑色鈦金屬",
+   "p": 28900,
    "v": "iPhone 16 Pro Max",
    "c": "256GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/1/b9/69/22649306225001_357.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22649306225001",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/9/d6/3b/22648283346491_508.jpg",
+   "u": "https://www.ruten.com.tw/item/show?22648283346491",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
   },
@@ -2355,18 +2295,6 @@
    "i": "https://gcs.rimg.com.tw/g1/4/18/a7/22644022605991_230.jpg",
    "u": "https://www.ruten.com.tw/item/show?22644022605991",
    "s": "懇得機通訊-高雄二手機-舊機買賣交換收購",
-   "src": "露天市集"
-  },
-  {
-   "t": "【PChome 24h購物】【CP認證福利品】Apple iPhone 16 Pro Max 256GB 白色鈦金屬 R",
-   "p": 29000,
-   "v": "iPhone 16 Pro Max",
-   "c": "256GB",
-   "b": null,
-   "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/5/60/f1/22650365256945_801.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22650365256945",
-   "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
   },
   {
@@ -2436,7 +2364,7 @@
    "c": "256GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/f/25/20/22649293473056_118.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/f/25/20/22649293473056_719.jpg",
    "u": "https://www.ruten.com.tw/item/show?22649293473056",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
@@ -2484,20 +2412,8 @@
    "c": "512GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/b/cc/23/22649304788003_240.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/b/cc/23/22649304788003_743.jpg",
    "u": "https://www.ruten.com.tw/item/show?22649304788003",
-   "s": "宅配滿$490免運｜ PC24h購物 露",
-   "src": "露天市集"
-  },
-  {
-   "t": "【PChome 24h購物】【福利品】Apple iPhone 16 Pro Max (256G)-黑色鈦金屬",
-   "p": 29990,
-   "v": "iPhone 16 Pro Max",
-   "c": "256GB",
-   "b": null,
-   "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/9/d6/3b/22648283346491_508.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22648283346491",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
   },
@@ -2538,18 +2454,6 @@
    "src": "露天市集"
   },
   {
-   "t": "【PChome 24h購物】【CP認證福利品】Apple iPhone 16 Pro 512GB 原色鈦金屬 R99N",
-   "p": 30490,
-   "v": "iPhone 16 Pro",
-   "c": "512GB",
-   "b": null,
-   "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/6/68/0b/22650369518603_734.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22650369518603",
-   "s": "宅配滿$490免運｜ PC24h購物 露",
-   "src": "露天市集"
-  },
-  {
    "t": "【艾爾巴二手】iPhone 16 Pro Max 512G A3296 6.9吋 沙漠鈦 #二手手機#嘉義店R219F",
    "p": 30500,
    "v": "iPhone 16 Pro Max",
@@ -2586,18 +2490,6 @@
    "src": "露天市集"
   },
   {
-   "t": "【PChome 24h購物】【CP認證福利品】Apple iPhone 16 Pro 512GB 白色鈦金屬 R99N",
-   "p": 31490,
-   "v": "iPhone 16 Pro",
-   "c": "512GB",
-   "b": null,
-   "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/c/02/6a/22650369885802_530.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22650369885802",
-   "s": "宅配滿$490免運｜ PC24h購物 露",
-   "src": "露天市集"
-  },
-  {
    "t": "【艾爾巴二手】iPhone 16 Pro Max 512G A3296 6.9吋 沙漠鈦 #二手手機#漢口店HFW6R",
    "p": 31500,
    "v": "iPhone 16 Pro Max",
@@ -2628,7 +2520,7 @@
    "c": "256GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/5/e0/67/22644043694183_918.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/5/e0/67/22644043694183_899.jpg",
    "u": "https://www.ruten.com.tw/item/show?22644043694183",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
@@ -2664,7 +2556,7 @@
    "c": "256GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/9/dd/5a/22648283348314_840.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/9/dd/5a/22648283348314_241.jpg",
    "u": "https://www.ruten.com.tw/item/show?22648283348314",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
@@ -2692,18 +2584,6 @@
    "u": "https://www.guardstation.com.tw/products/iphone-16-pro-max-256g-原色-20261130",
    "s": "保衛站",
    "src": "保衛站"
-  },
-  {
-   "t": "【PChome 24h購物】【CP認證福利品】Apple iPhone 16 Pro 512GB 白色鈦金屬 R99N",
-   "p": 31990,
-   "v": "iPhone 16 Pro",
-   "c": "512GB",
-   "b": null,
-   "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/2/5f/55/22648276565845_454.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22648276565845",
-   "s": "宅配滿$490免運｜ PC24h購物 露",
-   "src": "露天市集"
   },
   {
    "t": "iPhone 16 Pro Max 1TB 沙漠色鈦金屬 電池90% 附原盒 二手",
@@ -2748,20 +2628,8 @@
    "c": "512GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/2/20/84/22650341975172_548.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/2/20/84/22650341975172_656.jpg",
    "u": "https://www.ruten.com.tw/item/show?22650341975172",
-   "s": "宅配滿$490免運｜ PC24h購物 露",
-   "src": "露天市集"
-  },
-  {
-   "t": "【PChome 24h購物】【CP認證福利品】Apple iPhone 16 Pro Max 512GB 白色鈦金屬 R",
-   "p": 33490,
-   "v": "iPhone 16 Pro Max",
-   "c": "512GB",
-   "b": null,
-   "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/6/60/e0/22650369516768_779.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22650369516768",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
   },
@@ -2832,7 +2700,7 @@
    "c": "512GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/4/1e/d4/22651390681812_508.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/4/1e/d4/22651390681812_805.jpg",
    "u": "https://www.ruten.com.tw/item/show?22651390681812",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
@@ -2868,7 +2736,7 @@
    "c": "512GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/4/1f/16/22651390681878_244.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/4/1f/16/22651390681878_802.jpg",
    "u": "https://www.ruten.com.tw/item/show?22651390681878",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
@@ -2880,7 +2748,7 @@
    "c": "1TB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/4/34/ab/22651390687403_169.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/4/34/ab/22651390687403_793.jpg",
    "u": "https://www.ruten.com.tw/item/show?22651390687403",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
@@ -2892,7 +2760,7 @@
    "c": "512GB",
    "b": null,
    "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/7/d8/4b/22649291946059_672.jpg",
+   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/7/d8/4b/22649291946059_659.jpg",
    "u": "https://www.ruten.com.tw/item/show?22649291946059",
    "s": "宅配滿$490免運｜ PC24h購物 露",
    "src": "露天市集"
@@ -2908,18 +2776,6 @@
    "u": "https://www.smart3c.com.tw/zh-hant/products/used-apple-iphone-16-pro-max-1tb-69inch-5g",
    "s": "Smart3C",
    "src": "Smart3C"
-  },
-  {
-   "t": "【PChome 24h購物】【CP認證福利品】Apple iPhone 16 Pro Max 1TB 沙漠色鈦金屬 R9",
-   "p": 40690,
-   "v": "iPhone 16 Pro Max",
-   "c": "1TB",
-   "b": null,
-   "g": "福利品",
-   "i": "https://gcs.rimg.com.tw/g5/047/d2f/pchome/0/ed/02/22649310366978_328.jpg",
-   "u": "https://www.ruten.com.tw/item/show?22649310366978",
-   "s": "宅配滿$490免運｜ PC24h購物 露",
-   "src": "露天市集"
   }
  ],
  "errors": [
